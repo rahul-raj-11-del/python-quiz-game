@@ -1,0 +1,12 @@
+What is the capital of France?|Paris
+Which planet is known as the Red Planet?|Mars
+What is the chemical symbol for gold?|Au
+How many continents are there on Earth?|7,seven
+What is the powerhouse of the cell?|Mitochondria,mitochondrion
+Which language is primarily used for Android app development alongside Java?|Kotlin
+What is the speed of light in a vacuum (in km/s, rounded to nearest thousand)?|300000,300,000
+Who painted the Mona Lisa?|Leonardo da Vinci,da Vinci
+
+What is the largest ocean on Earth?|Pacific,Pacific Ocean
+What is the square root of 144?|12,twelve
+What gas do plants absorb from the atmosphere?|Carbon dioxide,CO2
